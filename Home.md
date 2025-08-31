@@ -10,7 +10,8 @@ Upgrade your listening experience with a player designed to be intelligent, conv
 
 📖 Overview
 
-* Schedio redefines playback by combining a professional audio engine with industry-first smart features such as:
+ Schedio redefines playback by combining a professional audio engine with industry-first smart features such as:
+
 * Scheduled Playback – Automate media playback at specific times.
 * Proximity Volume Control – Audio adapts based on your distance.
 * Human Detection – Music plays when someone is present.
