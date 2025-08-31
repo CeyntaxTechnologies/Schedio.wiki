@@ -2,7 +2,7 @@ Welcome to the Schedio wiki!
 
 **Schedio – Smarter Way to Listen**
 
-Schedio is an intelligent media player designed to deliver smarter, effortless, and adaptive listening experiences. This wiki will help you understand the features, installation, and usage of Schedio.
+Schedio is an intelligent media player designed to deliver smarter, effortless, and adaptive listening experiences with industry-first smart features. This wiki will help you understand the features, installation, and usage of Schedio.
 
 With Schedio, you can schedule songs to play at specific times, control volume automatically with proximity detection, and even play or pause music when a person is detected.
 
