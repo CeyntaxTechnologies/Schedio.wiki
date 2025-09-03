@@ -38,13 +38,13 @@ Usage
 
 
 
-**Developer’s Message – Why I Developed Schedio**
+**Developer’s Message – Why We Developed Schedio**
 
-As a music enthusiast and tech lover, I wanted a media player that does more than just play songs. I noticed that most players are either too simple or overly complicated, and none truly adapt to the way we listen. That’s why I created Schedio – an intelligent media player designed to make listening smarter, effortless, and more personalized.
+As music enthusiasts and tech innovators, we wanted a media player that truly adapts to the way people listen. That’s why we created Schedio – an intelligent media player designed to make listening smarter, effortless, and more personalized.
 
-With Schedio, my goal was to bring innovation to your music experience by combining industry-first smart features with a clean, intuitive interface. Whether you want to schedule your favorite tracks, automatically adjust playback, or discover music in a way that feels natural, Schedio is built to make it seamless.
+With Schedio, our goal was to bring innovation to the music experience by combining industry-first smart features with a clean, intuitive interface. Whether users want to schedule their favorite tracks, automatically adjust playback, or discover music in a way that feels natural, Schedio is built to make it seamless.
 
-This project reflects my belief that technology should enhance creativity and enjoyment rather than complicate it. I hope Schedio inspires users to enjoy music in a smarter and more meaningful way.
+This project reflects our belief that technology should enhance creativity and enjoyment rather than complicate it. We hope Schedio inspires users to enjoy music in a smarter and more meaningful way.
 
 
 License & Copyright
