@@ -36,6 +36,17 @@ Usage
 * Daily Routines – Automate playback for workouts, relaxation, or study.
 * Workspaces – Seamless, hands-free background music.
 
+
+
+**Developer’s Message – Why I Developed Schedio**
+
+As a music enthusiast and tech lover, I wanted a media player that does more than just play songs. I noticed that most players are either too simple or overly complicated, and none truly adapt to the way we listen. That’s why I created Schedio – an intelligent media player designed to make listening smarter, effortless, and more personalized.
+
+With Schedio, my goal was to bring innovation to your music experience by combining industry-first smart features with a clean, intuitive interface. Whether you want to schedule your favorite tracks, automatically adjust playback, or discover music in a way that feels natural, Schedio is built to make it seamless.
+
+This project reflects my belief that technology should enhance creativity and enjoyment rather than complicate it. I hope Schedio inspires users to enjoy music in a smarter and more meaningful way.
+
+
 License & Copyright
 
 Schedio was developed by Dushshantha Rajkumar, it is maintained by Ceyntax Technologies, ensuring continuous updates, enhancements, and long-term support.
